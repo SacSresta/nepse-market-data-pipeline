@@ -1,0 +1,22 @@
+[project]
+name = "nepse"
+version = "0.1.0"
+description = "Collect dated NEPSE share prices into an indexed SQLite archive"
+readme = "README.md"
+requires-python = ">=3.12"
+keywords = ["nepse", "nepal", "market-data", "scraper", "sqlite"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = [
+    "bs4>=0.0.2",
+    "numpy>=2.3.3",
+    "pandas>=2.3.2",
+    "selenium>=4.35.0",
+]

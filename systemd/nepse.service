@@ -1,0 +1,18 @@
+[Unit]
+Description=NEPSE daily price scraper
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+# Assumes the repository is checked out at ~/nepse; update both paths otherwise.
+WorkingDirectory=%h/nepse
+ExecStart=%h/nepse/.venv/bin/python -B %h/nepse/daemon.py
+Restart=always
+RestartSec=60
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target
